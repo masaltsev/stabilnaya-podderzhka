@@ -11,6 +11,7 @@
 - [Методические материалы](https://gitflic.ru/project/vnuki/stable-support/file?file=%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5+%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B) — описание проекта, роли, модель, методички для волонтёров и координаторов.
 - [Документы, соглашения, памятки](https://gitflic.ru/project/vnuki/stable-support/file?file=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B,+%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F,+%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B8) — анкеты, соглашения с подопечными и волонтёрами, чек-листы, справки, структура отчётов.
 - [Исследования](https://gitflic.ru/project/vnuki/stable-support/file?file=%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F) — обзоры и данные по социальному одиночеству и целевой аудитории.
+- [Обучение](https://gitflic.ru/project/vnuki/stable-support/file/?file=%D0%9E%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5) – курсы для воординаторов и волонтёров, в том числе в формате аудиоподкаста.
 
 ## Использование документов
 
