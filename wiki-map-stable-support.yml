@@ -1,129 +1,57 @@
-# Пример wiki-map.yml для репозитория «Стабильная поддержка»
-# Соответствует структуре SUMMARY.md; для тестов и синка с Яндекс.Вики.
-# Репозиторий: ~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Внуки/репозитории/Стабильная поддержка
+# wiki-map для репозитория «Стабильная поддержка»
+# Соответствует SUMMARY.md после пересборки методологии 2026-09.
 
 root_url: "/proekty-fonda/stable-support"
 
 pages:
-  # Общие сведения
+  - file: "Методические материалы/О программе.md"
+    wiki_path: "/proekty-fonda/stable-support/about"
+    title: "О программе"
 
-  - file: "Социальная франшиза «Стабильная поддержка»_ системная помощь пожилым людям.md"
-    wiki_path: "/proekty-fonda/stable-support/franchise"
-    title: "Социальная франшиза «Стабильная поддержка»"
+  - file: "Методические материалы/Для кого эта программа.md"
+    wiki_path: "/proekty-fonda/stable-support/for-whom"
+    title: "Для кого эта программа"
 
-  # CRM система
-  - file: "CRM система/CRM для координаторов и чат-боты для волонетров.md"
-    wiki_path: "/proekty-fonda/stable-support/crm/overview"
-    title: "CRM формы и MAX‑бот — обзор"
+  - file: "Методические материалы/Философия Я — Ты.md"
+    wiki_path: "/proekty-fonda/stable-support/philosophy"
+    title: "Философия: отношение «Я — Ты»"
 
-  - file: "CRM система/CRM для координаторов.md"
-    wiki_path: "/proekty-fonda/stable-support/crm/crm"
-    title: "CRM для координаторов"
+  - file: "Методические материалы/Правила программы.md"
+    wiki_path: "/proekty-fonda/stable-support/rules"
+    title: "Правила программы"
 
-  - file: "CRM система/Яндекс.Формы.md"
-    wiki_path: "/proekty-fonda/stable-support/crm/yandex-forms"
-    title: "Яндекс.Формы"
+  - file: "Методические материалы/Как устроена система.md"
+    wiki_path: "/proekty-fonda/stable-support/system"
+    title: "Как устроена система"
 
-  - file: "CRM система/Чат-бот MAX для волонтеров.md"
-    wiki_path: "/proekty-fonda/stable-support/crm/max-bot"
-    title: "Чат-бот MAX для волонтеров"
+  - file: "Методические материалы/Координатор.md"
+    wiki_path: "/proekty-fonda/stable-support/coordinator"
+    title: "Координатор"
 
-  - file: "CRM система/Дневник самонаблюдений — архитектура.md"
-    wiki_path: "/proekty-fonda/stable-support/crm/diary/architecture"
-    title: "Дневник самонаблюдений — архитектура"
+  - file: "Методические материалы/Волонтёр.md"
+    wiki_path: "/proekty-fonda/stable-support/volunteer"
+    title: "Волонтёр"
 
-  - file: "CRM система/Релиз-ноутс/2026-04-09 — Дневник самонаблюдений.md"
-    wiki_path: "/proekty-fonda/stable-support/crm/release-notes/2026-04-09"
-    title: "Release notes (2026-04-09) — Дневник самонаблюдений"
+  - file: "Методические материалы/Жизнь пары.md"
+    wiki_path: "/proekty-fonda/stable-support/pair-life"
+    title: "Жизнь пары"
 
-  # Методические материалы — модель проекта и роли
-  - file: "Методические материалы/00 - формальное описание проекта.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/formal-description"
-    title: "Формальное описание проекта"
+  - file: "Методические материалы/О чём говорить.md"
+    wiki_path: "/proekty-fonda/stable-support/conversation-topics"
+    title: "О чём говорить"
 
-  - file: "Методические материалы/01 - Волонтерства сопровождения - суть, роли, модель, система - ИТОГ.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/volunteering-essence"
-    title: "Волонтерство сопровождения: суть, роли, модель, система"
+  - file: "Методические материалы/Как находить волонтёров.md"
+    wiki_path: "/proekty-fonda/stable-support/recruiting"
+    title: "Как находить волонтёров"
 
-  - file: "Методические материалы/02 - модель и ключевые роли.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/model-and-roles"
-    title: "Модель и ключевые роли"
-
-  - file: "Методические материалы/04 - Обоснование приоритетных направлений - концепция Я - Ты.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/priority-directions"
-    title: "Обоснование приоритетных направлений (концепция Я — Ты)"
-
-  # Методические материалы — благополучатели и пары
-  - file: "Методические материалы/03 - Портрет и потребности благополучателей.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/beneficiaries-portrait"
-    title: "Портрет и потребности благополучателей"
-
-  - file: "Методические материалы/07 - Пара - волонтер - подопечный.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/volunteer-beneficiary-pair"
-    title: "Пара «волонтер — подопечный»"
-
-  # Методические материалы — волонтеры и координация
-  - file: "Методические материалы/05 - Границы ответственности и трудности волонтеров.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/volunteer-boundaries"
-    title: "Границы ответственности и трудности волонтеров"
-
-  - file: "Методические материалы/06 - Цели и функционал волонтеров.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/volunteer-goals"
-    title: "Цели и функционал волонтеров"
-
-  - file: "Методические материалы/08 - Функционал координаторов и супервизия.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/coordinators-supervision"
-    title: "Функционал координаторов и супервизия"
-
-  - file: "Методические материалы/09 - О рекрутинге волонтеров.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/recruiting"
-    title: "Рекрутинг волонтеров"
-
-  - file: "Методические материалы/Методичка темы общения.md"
-    wiki_path: "/proekty-fonda/stable-support/methodology/communication-topics"
-    title: "Методичка: темы для общения"
-
-  # Обучение
-  - file: "Обучение/Курс для координаторов/README.md"
+  - file: "Обучение/Курс для координаторов.md"
     wiki_path: "/proekty-fonda/stable-support/training/coordinators"
     title: "Курс для координаторов"
 
-  - file: "Обучение/Курс для волонтеров/README.md"
+  - file: "Обучение/Курс для волонтеров.md"
     wiki_path: "/proekty-fonda/stable-support/training/volunteers"
     title: "Курс для волонтеров"
 
-  # Документы и соглашения — для благополучателей
-  - file: "Документы, соглашения, памятки/Анкета для благополучателя для волонтерства сопровождения.md"
-    wiki_path: "/proekty-fonda/stable-support/documents/beneficiary-questionnaire"
-    title: "Анкета благополучателя"
-
-  - file: "Документы, соглашения, памятки/СОГЛАШЕНИЕ с подопечным.md"
-    wiki_path: "/proekty-fonda/stable-support/documents/agreement-beneficiary"
-    title: "Соглашение с подопечным"
-
-  - file: "Документы, соглашения, памятки/Справка для ПОЖИЛОГО ЧЕЛОВЕКА.md"
-    wiki_path: "/proekty-fonda/stable-support/documents/certificate-elderly"
-    title: "Справка для пожилого человека"
-
-  # Документы и соглашения — для волонтеров
-  - file: "Документы, соглашения, памятки/Соглашение с волонтером - NEW.md"
-    wiki_path: "/proekty-fonda/stable-support/documents/agreement-volunteer"
-    title: "Соглашение с волонтером"
-
-  - file: "Документы, соглашения, памятки/Согласие на несовершеннолетних.md"
-    wiki_path: "/proekty-fonda/stable-support/documents/consent-minors"
-    title: "Согласие на несовершеннолетних"
-
-  - file: "Документы, соглашения, памятки/Чек-лист для первичного визита.md"
-    wiki_path: "/proekty-fonda/stable-support/documents/checklist-first-visit"
-    title: "Чек-лист для первичного визита"
-
-  # Документы и соглашения — для координаторов
-  - file: "Документы, соглашения, памятки/Структура ежемесячного отчета координатора.md"
-    wiki_path: "/proekty-fonda/stable-support/documents/coordinator-report"
-    title: "Структура ежемесячного отчета координатора"
-
-  # Исследования
-  - file: "Исследования/Социальное одиночество_ обзор исследований.md"
+  - file: "Исследования/Социальное одиночество.md"
     wiki_path: "/proekty-fonda/stable-support/research/social-loneliness"
     title: "Социальное одиночество: обзор исследований"
