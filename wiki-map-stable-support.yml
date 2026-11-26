@@ -30,7 +30,7 @@ pages:
 
   - file: "Методические материалы/Волонтёр.md"
     wiki_path: "/proekty-fonda/stable-support/volunteer"
-    title: "Волонтёр"
+    title: "Волонтер"
 
   - file: "Методические материалы/Жизнь пары.md"
     wiki_path: "/proekty-fonda/stable-support/pair-life"
@@ -38,11 +38,15 @@ pages:
 
   - file: "Методические материалы/О чём говорить.md"
     wiki_path: "/proekty-fonda/stable-support/conversation-topics"
-    title: "О чём говорить"
+    title: "О чем говорить"
 
   - file: "Методические материалы/Как находить волонтёров.md"
     wiki_path: "/proekty-fonda/stable-support/recruiting"
-    title: "Как находить волонтёров"
+    title: "Как находить волонтеров"
+
+  - file: "Методические материалы/Как находить подопечных.md"
+    wiki_path: "/proekty-fonda/stable-support/finding-beneficiaries"
+    title: "Как находить подопечных"
 
   - file: "Обучение/Курс для координаторов.md"
     wiki_path: "/proekty-fonda/stable-support/training/coordinators"
